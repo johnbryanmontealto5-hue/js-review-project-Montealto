@@ -1,0 +1,54 @@
+body {
+  background-color: rgb(90, 100, 238);
+}
+
+.nav-links {
+  display: flex;
+  flex-direction: column;
+  text-align: right;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+}
+
+.nav-links a:hover {
+  text-decoration: underline;
+}
+
+.dashboard-box {
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.hidden {
+  display: none !important;
+}
+
+/* Role badges in tables */
+.badge-admin {
+  background-color: #dc3545;
+  color: white;
+  padding: 3px 8px;
+  border-radius: 4px;
+  font-size: 0.8rem;
+}
+
+.badge-user {
+  background-color: #0d6efd;
+  color: white;
+  padding: 3px 8px;
+  border-radius: 4px;
+  font-size: 0.8rem;
+}
+
+.badge-pending {
+  background-color: #ffc107;
+  color: #333;
+  padding: 3px 8px;
+  border-radius: 4px;
+  font-size: 0.8rem;
+}
